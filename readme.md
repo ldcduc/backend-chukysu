@@ -1,0 +1,5 @@
+# Start
+
+```bash
+cargo run
+```
